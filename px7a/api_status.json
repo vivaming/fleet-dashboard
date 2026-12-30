@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "snapshot_id": "1c7b9e093316",
-  "generated_at": "2026-12-30T21:29:44Z",
+  "snapshot_id": "6535fc4a7765",
+  "generated_at": "2026-12-30T21:59:47Z",
   "collect_interval_s": 15,
   "web_refresh_hint_s": 5,
   "stale_after_s": 60,
   "unknown_after_s": 125,
   "collector": {
     "pid": 1240438,
-    "cycle": 444110,
-    "last_success_at": "2026-12-30T21:29:44Z",
-    "round_seconds": 3.603,
+    "cycle": 444207,
+    "last_success_at": "2026-12-30T21:59:47Z",
+    "round_seconds": 3.534,
     "name": "collect_lite",
     "version": 1
   },
@@ -19,9 +19,9 @@
       "host_id": "ming-server",
       "short": ".65",
       "transport": "local",
-      "observed_at": "2026-12-30T21:29:40Z",
-      "observed_at_epoch": 1798666180.815086,
-      "last_success_at": "2026-12-30T21:29:40Z",
+      "observed_at": "2026-12-30T21:59:43Z",
+      "observed_at_epoch": 1798667983.8871326,
+      "last_success_at": "2026-12-30T21:59:43Z",
       "error": null,
       "bots": [
         {
@@ -33,9 +33,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 221154s 前"
+              "无待执行任务；最近活动 222957s 前"
             ],
-            "progress_age_s": 221154
+            "progress_age_s": 222957
           },
           "tokens": {
             "totals": [
@@ -1367,9 +1367,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 7201525s 前"
+              "无待执行任务；最近活动 7203328s 前"
             ],
-            "progress_age_s": 7201525
+            "progress_age_s": 7203328
           },
           "tokens": {
             "totals": [
@@ -1783,9 +1783,9 @@
       "host_id": "win-station",
       "short": ".67",
       "transport": "ssh",
-      "observed_at": "2026-12-30T21:29:41Z",
-      "observed_at_epoch": 1798666180.815086,
-      "last_success_at": "2026-12-30T21:29:41Z",
+      "observed_at": "2026-12-30T21:59:44Z",
+      "observed_at_epoch": 1798667983.8871326,
+      "last_success_at": "2026-12-30T21:59:44Z",
       "error": null,
       "bots": [
         {
@@ -1797,9 +1797,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 5311013s 前"
+              "无待执行任务；最近活动 5312816s 前"
             ],
-            "progress_age_s": 5311013
+            "progress_age_s": 5312816
           },
           "tokens": {
             "totals": [
@@ -3215,9 +3215,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 6682772s 前"
+              "无待执行任务；最近活动 6684575s 前"
             ],
-            "progress_age_s": 6682772
+            "progress_age_s": 6684575
           },
           "tokens": {
             "totals": [
@@ -3816,9 +3816,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 7201592s 前"
+              "无待执行任务；最近活动 7203395s 前"
             ],
-            "progress_age_s": 7201592
+            "progress_age_s": 7203395
           },
           "tokens": {
             "totals": [
@@ -4621,9 +4621,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 6344443s 前"
+              "无待执行任务；最近活动 6346246s 前"
             ],
-            "progress_age_s": 6344443
+            "progress_age_s": 6346246
           },
           "tokens": {
             "totals": [
@@ -5526,9 +5526,9 @@
       "host_id": "ming-ai-station",
       "short": ".69",
       "transport": "ssh-wsl",
-      "observed_at": "2026-12-30T21:29:44Z",
-      "observed_at_epoch": 1798666180.815086,
-      "last_success_at": "2026-12-30T21:29:44Z",
+      "observed_at": "2026-12-30T21:59:47Z",
+      "observed_at_epoch": 1798667983.8871326,
+      "last_success_at": "2026-12-30T21:59:47Z",
       "error": null,
       "bots": [
         {
@@ -6282,8 +6282,8 @@
     "collector_note": "static-copied from /tmp/snap_final2.json (probe not implemented in collect_lite)"
   },
   "self_check": {
-    "checked_at": "2026-12-30T21:29:44Z",
-    "snapshot_id": "1c7b9e093316",
+    "checked_at": "2026-12-30T21:59:47Z",
+    "snapshot_id": "6535fc4a7765",
     "status": "error",
     "error_count": 2,
     "warning_count": 2,
