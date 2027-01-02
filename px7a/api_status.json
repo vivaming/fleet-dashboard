@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "snapshot_id": "4eec00cecab9",
-  "generated_at": "2027-01-02T11:59:54Z",
+  "snapshot_id": "b165aa8ebfc1",
+  "generated_at": "2027-01-02T12:29:46Z",
   "collect_interval_s": 15,
   "web_refresh_hint_s": 5,
   "stale_after_s": 60,
   "unknown_after_s": 125,
   "collector": {
     "pid": 1240438,
-    "cycle": 457996,
-    "last_success_at": "2027-01-02T11:59:54Z",
-    "round_seconds": 1.07,
+    "cycle": 458107,
+    "last_success_at": "2027-01-02T12:29:46Z",
+    "round_seconds": 1.92,
     "name": "collect_lite",
     "version": 1
   },
@@ -19,9 +19,9 @@
       "host_id": "ming-server",
       "short": ".65",
       "transport": "local",
-      "observed_at": "2027-01-02T11:59:53Z",
-      "observed_at_epoch": 1798891193.4763868,
-      "last_success_at": "2027-01-02T11:59:53Z",
+      "observed_at": "2027-01-02T12:29:45Z",
+      "observed_at_epoch": 1798892985.0621228,
+      "last_success_at": "2027-01-02T12:29:45Z",
       "error": null,
       "bots": [
         {
@@ -33,9 +33,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 446166s 前"
+              "无待执行任务；最近活动 447958s 前"
             ],
-            "progress_age_s": 446166
+            "progress_age_s": 447958
           },
           "tokens": {
             "totals": [
@@ -1367,9 +1367,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 7426538s 前"
+              "无待执行任务；最近活动 7428329s 前"
             ],
-            "progress_age_s": 7426538
+            "progress_age_s": 7428329
           },
           "tokens": {
             "totals": [
@@ -1783,9 +1783,9 @@
       "host_id": "win-station",
       "short": ".67",
       "transport": "ssh",
-      "observed_at": "2027-01-02T11:59:54Z",
-      "observed_at_epoch": 1798891193.4763868,
-      "last_success_at": "2027-01-02T11:59:54Z",
+      "observed_at": "2027-01-02T12:29:45Z",
+      "observed_at_epoch": 1798892985.0621228,
+      "last_success_at": "2027-01-02T12:29:45Z",
       "error": null,
       "bots": [
         {
@@ -1797,9 +1797,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 5536026s 前"
+              "无待执行任务；最近活动 5537817s 前"
             ],
-            "progress_age_s": 5536026
+            "progress_age_s": 5537817
           },
           "tokens": {
             "totals": [
@@ -3215,9 +3215,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 6907785s 前"
+              "无待执行任务；最近活动 6909576s 前"
             ],
-            "progress_age_s": 6907785
+            "progress_age_s": 6909576
           },
           "tokens": {
             "totals": [
@@ -3816,9 +3816,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 7426604s 前"
+              "无待执行任务；最近活动 7428396s 前"
             ],
-            "progress_age_s": 7426604
+            "progress_age_s": 7428396
           },
           "tokens": {
             "totals": [
@@ -4621,9 +4621,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 6569456s 前"
+              "无待执行任务；最近活动 6571247s 前"
             ],
-            "progress_age_s": 6569456
+            "progress_age_s": 6571247
           },
           "tokens": {
             "totals": [
@@ -5526,9 +5526,9 @@
       "host_id": "ming-ai-station",
       "short": ".69",
       "transport": "ssh-wsl",
-      "observed_at": "2027-01-02T11:59:54Z",
-      "observed_at_epoch": 1798891193.4763868,
-      "last_success_at": "2027-01-02T11:59:54Z",
+      "observed_at": "2027-01-02T12:29:46Z",
+      "observed_at_epoch": 1798892985.0621228,
+      "last_success_at": "2027-01-02T12:29:46Z",
       "error": null,
       "bots": [
         {
@@ -5540,9 +5540,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 6873485s 前"
+              "无待执行任务；最近活动 6875276s 前"
             ],
-            "progress_age_s": 6873485
+            "progress_age_s": 6875276
           },
           "tokens": {
             "totals": [
@@ -5733,9 +5733,9 @@
           "work": {
             "state": "在线·空闲",
             "reasons": [
-              "无待执行任务；最近活动 7514753s 前"
+              "无待执行任务；最近活动 7516544s 前"
             ],
-            "progress_age_s": 7514753
+            "progress_age_s": 7516544
           },
           "tokens": {
             "totals": [
@@ -6461,8 +6461,8 @@
     "collector_note": "static-copied from /tmp/snap_final2.json (probe not implemented in collect_lite)"
   },
   "self_check": {
-    "checked_at": "2027-01-02T11:59:54Z",
-    "snapshot_id": "4eec00cecab9",
+    "checked_at": "2027-01-02T12:29:46Z",
+    "snapshot_id": "b165aa8ebfc1",
     "status": "ok",
     "error_count": 0,
     "warning_count": 0,
